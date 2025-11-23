@@ -1,0 +1,22 @@
+meta {
+  name: Update Grade
+  type: http
+  seq: 14
+}
+
+put {
+  url: http://localhost:3030/api/grades/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "grade": 8.5
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,16 @@
+meta {
+  name: Get Subject
+  type: http
+  seq: 8
+}
+
+get {
+  url: http://localhost:3030/api/subjects/1
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

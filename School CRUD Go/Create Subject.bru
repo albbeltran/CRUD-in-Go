@@ -1,0 +1,22 @@
+meta {
+  name: Create Subject
+  type: http
+  seq: 6
+}
+
+post {
+  url: http://localhost:3030/api/subjects/
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "name": "Mathematics"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

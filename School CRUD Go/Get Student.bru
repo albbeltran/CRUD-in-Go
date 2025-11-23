@@ -1,0 +1,16 @@
+meta {
+  name: Get Student
+  type: http
+  seq: 4
+}
+
+get {
+  url: http://localhost:3030/api/students/1
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
